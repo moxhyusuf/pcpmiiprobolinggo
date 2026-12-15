@@ -48,8 +48,8 @@
                                 </div>
                                 <div class="floating-images">
                                     <!-- <div class="floating-image floating-image-1">
-                                                                                                                                        <img src="assets/img/logo-pmii.png" alt="Grilled Seafood" class="img-fluid">
-                                                                                                                                    </div> -->
+                                                                                                                                                                <img src="assets/img/logo-pmii.png" alt="Grilled Seafood" class="img-fluid">
+                                                                                                                                                            </div> -->
                                     <div class="floating-image floating-image-2">
                                         <img src="{{ asset('img/logo-pmii.png') }}" alt="Mediterranean Dessert" class="img-fluid">
                                     </div>
@@ -72,7 +72,7 @@
                 <div class="row align-items-center">
                     <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
                         <div class="about-image">
-                            <img src="{{ asset('img/img-3_.jpg') }}" alt="Executive Chef" class="img-fluid rounded-lgd shadow">
+                            <img src="{{ asset('img/img-3_.png') }}" alt="Executive Chef" class="img-fluid rounded-lgd shadow">
                         </div>
                     </div>
 
@@ -85,7 +85,7 @@
 
                             <div class="story-text">
                                 <p>PC PMII Probolinggo merupakan wadah bagi kader-kader pergerakan untuk mengembangkan potensi intelektual, spiritual, dan sosial dalam bingkai nilai-nilai Ahlussunnah wal Jamaah. Dengan semangat “Dzikir, Fikir, dan Amal Sholeh”, kami berkomitmen untuk menjadi garda terdepan dalam membangun peradaban bangsa yang berkeadilan dan berkemajuan.</p>
-                                <p>Di bawah kepemimpinan Dedi Bayu Angga, PC PMII Probolinggo masa khidmat 2025–2026 berfokus pada penguatan kaderisasi, kolaborasi lintas sektor, serta optimalisasi digitalisasi organisasi.</p>
+                                <p>Di bawah kepemimpinan Moch Andi Fauzan SH, PC PMII Probolinggo masa khidmat 2025–2026 berfokus pada penguatan kaderisasi, kolaborasi lintas sektor, serta optimalisasi digitalisasi organisasi.</p>
                             </div>
 
 
@@ -93,7 +93,7 @@
                                 <blockquote>
                                     "Kader PMII harus hadir sebagai motor perubahan — menjaga nilai-nilai keislaman dan kebangsaan dalam setiap langkah perjuangan."
                                 </blockquote>
-                                <cite>— Dedi Bayu Angga, Ketua Umum PC PMII Probolinggo</cite>
+                                <cite>— Moch Andi Fauzan SH, Ketua Umum PC PMII Probolinggo</cite>
                             </div>
 
                             <div class="cta-buttons">
@@ -257,7 +257,7 @@
                                 <div class="step-number">04</div>
                                 <div class="step-content">
                                     <h3>Masa Khidmat 2025–2026</h3>
-                                    <p>Di bawah kepemimpinan Dedi Bayu Angga, PC PMII Probolinggo mengusung semangat “Transformasi Gerakan, Digitalisasi Organisasi” sebagai arah baru perjuangan mahasiswa Islam di era modern.</p>
+                                    <p>Di bawah kepemimpinan Moch Andi Fauzan SH, PC PMII Probolinggo mengusung semangat “Transformasi Gerakan, Digitalisasi Organisasi” sebagai arah baru perjuangan mahasiswa Islam di era modern.</p>
                                 </div>
                             </div>
 

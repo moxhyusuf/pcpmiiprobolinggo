@@ -121,9 +121,9 @@
                 <div class="team-grid" data-aos="fade-up" data-aos-delay="400">
                     <div class="row g-4">
                         <div class="col-lg-3 col-md-6">
-                            <div class="team-member" data-aos="flip-left" data-aos-delay="100">
+                            <div class="team-member" data-aos="flip-left" data-aos-delay="150">
                                 <div class="member-photo">
-                                    <img src="{{ asset('img/img-3_.jpg') }}" class="img-fluid" alt="Team Member">
+                                    <img src="{{ asset('img/empty.jpg') }}" class="img-fluid" alt="Team Member">
                                     <div class="overlay">
                                         <div class="social-icons">
                                             <a href="#"><i class="bi bi-instagram"></i></a>
@@ -132,8 +132,8 @@
                                     </div>
                                 </div>
                                 <div class="member-info">
-                                    <h4>Dedi Bayu Angga</h4>
-                                    <span class="position">Ketua Umum</span>
+                                    <h4>Nama </h4>
+                                    <span class="position">Jabatan</span>
                                 </div>
                             </div>
                         </div>

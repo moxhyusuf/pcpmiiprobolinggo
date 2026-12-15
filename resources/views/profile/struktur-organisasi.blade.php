@@ -123,7 +123,7 @@
                         <div class="col-lg-3 col-md-6">
                             <div class="team-member" data-aos="flip-left" data-aos-delay="100">
                                 <div class="member-photo">
-                                    <img src="{{ asset('img/img-3_.jpg') }}" class="img-fluid" alt="Team Member">
+                                    <img src="{{ asset('img/img-3_.png') }}" class="img-fluid" alt="Team Member">
                                     <div class="overlay">
                                         <div class="social-icons">
                                             <a href="#"><i class="bi bi-instagram"></i></a>
@@ -132,7 +132,7 @@
                                     </div>
                                 </div>
                                 <div class="member-info">
-                                    <h4>Dedi Bayu Angga</h4>
+                                    <h4>Moch Andi Fauzan SH</h4>
                                     <span class="position">Ketua Umum</span>
                                 </div>
                             </div>

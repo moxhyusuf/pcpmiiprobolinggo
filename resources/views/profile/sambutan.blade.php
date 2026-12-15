@@ -56,7 +56,7 @@
                 <div class="row align-items-center g-5">
                     <div class="col-lg-5 text-center" data-aos="fade-right">
                         <div class="photo-wrapper">
-                            <img src="{{ asset('img/img-3_.jpg') }}" alt="Ketua Umum PMII Probolinggo" class="img-fluid rounded-4 shadow-lg">
+                            <img src="{{ asset('img/img-3_.png') }}" alt="Ketua Umum PMII Probolinggo" class="img-fluid rounded-4 shadow-lg">
                         </div>
                     </div>
 
@@ -68,7 +68,7 @@
                         <p style="text-align: justify;">Puji syukur kita panjatkan ke hadirat Allah SWT atas limpahan rahmat, taufik, dan hidayah-Nya. Pergerakan Mahasiswa Islam Indonesia (PMII) Cabang Kabupaten Probolinggo berkomitmen untuk terus berkhidmat kepada umat, bangsa, dan negara.</p>
                         <p style="text-align: justify;">Melalui semangat intelektual, spiritual, dan sosial, kami berupaya menghadirkan kader-kader yang progresif, kritis, dan berakhlakul karimah.</p>
                         <p class="fw-semibold mt-4">Wassalamu'alaikum warahmatullahi wabarakatuh.</p>
-                        <h5 class="fw-bold mt-3 mb-0 text-dark">Dedi Bayu Angga</h5>
+                        <h5 class="fw-bold mt-3 mb-0 text-dark">Moch Andi Fauzan SH</h5>
                         <small class="text-muted">Ketua Umum PC PMII Kabupaten Probolinggo</small>
                     </div>
                 </div>
